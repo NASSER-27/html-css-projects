@@ -1,0 +1,64 @@
+.content {
+    position: absolute;
+    width: 850px;
+    height: 350px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    grid-template-areas: "one two two two four"
+        " one three three three four"
+        " five five six eight eight"
+        " seven seven seven eight eight";
+}
+
+.font {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one {
+    grid-area: one;
+    background-color: #1abc9c;
+}
+
+.two {
+    grid-area: two;
+    background-color: #e67e22;
+}
+
+.three {
+    grid-area: three;
+    background-color: #27ae60;
+}
+
+.four {
+    grid-area: four;
+    background-color: #f39c12;
+}
+
+.five {
+    grid-area: five;
+    background-color: #3498db;
+}
+
+.six {
+    grid-area: six;
+    background-color: #8e44ad;
+}
+
+.seven {
+    grid-area: seven;
+    background-color: #2c3e50;
+}
+
+.eight {
+    grid-area: eight;
+    background-color: #c0392b;
+}
